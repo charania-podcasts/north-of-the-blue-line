@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>North of the Blue Line</title><link>https://charania-podcasts.github.io/north-of-the-blue-line</link><language>en-ca</language>
+<description>Two hosts talk NHL news, debates and rumours from a Canadian point of view. This show is AI-generated: the hosts are synthetic voices and the scripts are written by AI from published reporting.</description>
+<itunes:author>Akeel Charania</itunes:author><itunes:owner><itunes:name>Akeel Charania</itunes:name><itunes:email>akeelcharania@gmail.com</itunes:email></itunes:owner>
+<itunes:image href="https://charania-podcasts.github.io/north-of-the-blue-line/cover.jpg"/>
+<itunes:category text="Sports"><itunes:category text="Hockey"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<item><title>McDavid and Bolduc win it in overtime, Habs-Leafs drama, Canada at the World Juniors, and the Toronto question</title>
+<description>Sunday overtime wins for Edmonton and Montreal, Saturday's Canadian clashes, Canada's World Junior start, the Maple Leafs' season, the latest trade chatter, and a buy, sell or wait on all seven Canadian teams. This episode is AI-generated: the hosts are synthetic voices.
+
+Sources:
+NHL.com status report, Dec. 27 https://www.nhl.com/news/nhl-status-report-news-and-notes-december-27-2026
+Spector's Hockey, Saturday results https://www.spectorshockey.net/2026/12/nhl-morning-coffee-headlines-december-27-2026/
+Spector's Hockey, rumour roundup https://www.spectorshockey.net/2026/12/sunday-nhl-rumor-roundup-december-27-2026/
+The Hockey Writers https://thehockeywriters.com/nhl-rumours-canadiens-injuries-to-demidov-more-ekman-larsson-trade-no-robertson-extension-12-27-2026
+CHL, World Juniors preview and results https://chl.ca/article/2027-world-juniors-daily-dec-27
+Canadian Press via Lethbridge Herald, Sweden and Czechia results https://lethbridgeherald.com/sports/national-sports/2026/12/27/sweden-rebounds-from-opening-loss-to-beat-slovakia-5-2-in-world-junior-hockey/
+NHL.com World Junior schedule https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv
+NHL.com World Junior roundup, Dec. 27 https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-2-december-27-2026
+Daily Faceoff, Matthews comments, Dec. 18 https://www.dailyfaceoff.com/news/sometimes-you-have-to-have-a-kick-in-the-ass-auston-matthews-toronto-maple-leafs-struggles-jim-hiller
+NHL.com, Winter Classic https://www.nhl.com/news/utah-mammoth-colorado-avalanche-2027-winter-classic-set-for-new-years-eve
+NHL.com, World Cup of Hockey 2028 https://www.nhl.com/news/world-cup-of-hockey-2028-to-be-played-in-calgary-edmonton-prague
+NHL.com, payroll ranges https://www.nhl.com/news/nhl-nhlpa-announce-team-payroll-ranges-for-next-3-seasons-through-2027-28
+Sportradar sports data feed, Dec. 27 scores, scoring summaries and standings</description>
+<guid isPermaLink="false">24dd2a8e-8fff-5c5b-ba83-4234100f9742</guid><pubDate>Mon, 28 Dec 2026 06:57:20 +0000</pubDate>
+<enclosure url="https://charania-podcasts.github.io/north-of-the-blue-line/audio/2026-12-27.mp3" length="17176703" type="audio/mpeg"/>
+<itunes:duration>2147</itunes:duration><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
