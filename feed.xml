@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
 <title>North of the Blue Line</title><link>https://charania-podcasts.github.io/north-of-the-blue-line</link><language>en-ca</language>
 <description>Two hosts talk NHL news, debates and rumours from a Canadian point of view. This show is AI-generated: the hosts are synthetic voices and the scripts are written by AI from published reporting.</description>
-<itunes:author>Akeel Charania</itunes:author><itunes:owner><itunes:name>Akeel Charania</itunes:name><itunes:email>akeelcharania@gmail.com</itunes:email></itunes:owner>
+<itunes:author>North of the Blue Line</itunes:author><itunes:owner><itunes:name>North of the Blue Line</itunes:name><itunes:email>akeelcharania@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://charania-podcasts.github.io/north-of-the-blue-line/cover.jpg"/>
 <itunes:category text="Sports"><itunes:category text="Hockey"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
